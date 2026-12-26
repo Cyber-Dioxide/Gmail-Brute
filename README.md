@@ -1,21 +1,4 @@
-<div align="center">
 
-# 🔥 SMTP Tester Pro v2.0
-
-### Advanced SMTP Credential Testing Tool
-
-**A standalone, asynchronous SMTP testing tool with proxy support, beautiful UI, and comprehensive features**
-
-[![Python](https://img.shields.io/badge/Python-3.8%2B-blue?style=for-the-badge&logo=python)](https://www.python.org/)
-[![Platform](https://img.shields.io/badge/Platform-Windows%20%7C%20Linux%20%7C%20macOS-green?style=for-the-badge)](https://github.com/Cyber-Dioxide/Gmail-Brute)
-[![License](https://img.shields.io/badge/License-Educational-yellow?style=for-the-badge)](LICENSE)
-[![Stars](https://img.shields.io/github/stars/Cyber-Dioxide/Gmail-Brute?style=for-the-badge)](https://github.com/Cyber-Dioxide/Gmail-Brute/stargazers)
-
-<img width="1348" height="795" alt="Screenshot from 2026-03-20 12-45-17" src="https://github.com/user-attachments/assets/14a06354-d0bb-4684-992f-790117f86bf8" />
-
-</div>
-
----
 
 ## 🚀 What's New in v2.0
 
@@ -262,69 +245,11 @@ A comprehensive **PDF User Guide** is included:
 
 ---
 
-## 💖 Support This Project
 
-<div align="center">
-
-### ⭐ If this tool helped you, please consider supporting development!
-
-[![Donate $20](https://img.shields.io/badge/Donate-$20-ff69b4?style=for-the-badge)](https://hiderox.com/payment.html?amt=20)
-
-**Your support keeps this project alive and updated!**
-
-Building and maintaining open-source security tools takes countless hours of development, testing, and documentation. By supporting this project, you help:
-
-- 🚀 **Fund new features** and improvements
-- 🐛 **Fix bugs** and issues faster
-- 📚 **Create better documentation** and tutorials
-- 🔒 **Keep the tool updated** with latest security practices
-
-**Every contribution matters!** Whether it's $5 or $50, your support directly impacts the future of this tool.
-
-[![Support Development](https://img.shields.io/badge/Support_Development-Click_Here-blue?style=for-the-badge)](https://hiderox.com/payment.html?amt=20)
-
-</div>
-
----
-
-## 📞 Contact & Support
-
-<div align="center">
-
-| Platform | Link |
-|----------|------|
-| 📱 **Telegram Channel** | [https://t.me/cyox2](https://t.me/cyox2) |
-| 💬 **Telegram DM** | [Contact Me](https://t.me/cyberoxide) |
-| 📷 **Instagram** | [@coding_memz](https://instagram.com/coding_memz) |
-| 🌐 **Website** | [Cyber Dioxide](https://www.cyox2.com) |
 | 📧 **Blog Tutorial** | [How to Use Guide](https://www.cyox2.com/2023/11/gmail-bruteforce-how-to-perform-and-how.html) |
 
-</div>
 
----
 
-## 🎓 Services Offered
-
-| Service | Description | Contact |
-|---------|-------------|---------|
-| 🔓 **Account Recovery** | Professional bruteforce service | DM on Instagram |
-| 🛠️ **Custom Tools** | Get your own custom hacking tool | DM on Instagram |
-| 📋 **Password Lists** | 14M+ world's most used passwords | DM on Instagram |
-| 📚 **Hacking Course** | Comprehensive ethical hacking course | DM on Instagram |
-
----
-
-## 🤝 Contributing
-
-Contributions are welcome! Please feel free to submit a Pull Request.
-
-1. Fork the repository
-2. Create your feature branch (`git checkout -b feature/AmazingFeature`)
-3. Commit your changes (`git commit -m 'Add some AmazingFeature'`)
-4. Push to the branch (`git push origin feature/AmazingFeature`)
-5. Open a Pull Request
-
----
 
 ## ⚖️ Legal Disclaimer
 
